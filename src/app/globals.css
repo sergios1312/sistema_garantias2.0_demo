@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 5%;
+    --foreground: 213 31% 91%;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Evita el auto-escalado de texto de iOS/Android al rotar el dispositivo. */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased;
+    /* Cinturón de seguridad: ningún hijo debe forzar scroll horizontal de
+       toda la página en móvil. Las tablas anchas usan su propio overflow-x-auto. */
+    overflow-x: hidden;
+  }
+
+  /* ── Anti-zoom en iOS ───────────────────────────────────────
+     Safari iOS hace zoom automático al enfocar cualquier campo con
+     font-size < 16px. Forzamos 16px SOLO en móvil (≤640px) para que los
+     formularios densos del escritorio conserven su tamaño compacto. */
+  @media (max-width: 640px) {
+    input:not([type="checkbox"]):not([type="radio"]),
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+  }
+
+  /* Scrollbar personalizada */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-slate-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-700 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-600;
+  }
+}

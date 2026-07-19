@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Subida de imágenes a R2</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0b1120; --card: #111a2e; --card2: #0e1627; --line: #1e293b;
+    --txt: #e2e8f0; --mut: #64748b; --ind: #6366f1; --cyan: #22d3ee; --grn: #34d399;
+  }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(1200px 700px at 50% -10%, #16203a 0%, var(--bg) 55%);
+    color: var(--txt); min-height: 100vh; display: flex; align-items: center;
+    justify-content: center; padding: 24px;
+  }
+  .wrap { width: 100%; max-width: 760px; }
+  .card {
+    background: linear-gradient(180deg, var(--card) 0%, var(--card2) 100%);
+    border: 1px solid var(--line); border-radius: 22px; padding: 28px 30px 26px;
+    box-shadow: 0 24px 60px -20px rgba(0,0,0,.6);
+  }
+  .head { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+  .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--grn);
+    box-shadow: 0 0 0 0 rgba(52,211,153,.6); animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(52,211,153,.5)} 70%{box-shadow:0 0 0 10px rgba(52,211,153,0)} 100%{box-shadow:0 0 0 0 rgba(52,211,153,0)} }
+  .title { font-size: 16px; font-weight: 700; letter-spacing: .2px; }
+  .sub { font-size: 12px; color: var(--mut); }
+  .pctrow { display: flex; align-items: baseline; gap: 14px; margin: 6px 0 16px; }
+  .pct { font-size: 64px; font-weight: 800; line-height: 1;
+    background: linear-gradient(90deg, var(--ind), var(--cyan)); -webkit-background-clip: text;
+    background-clip: text; -webkit-text-fill-color: transparent; }
+  .count { font-size: 15px; color: var(--mut); font-variant-numeric: tabular-nums; }
+  .count b { color: var(--txt); font-weight: 700; }
+  .bar { height: 16px; background: #0a1020; border: 1px solid var(--line);
+    border-radius: 999px; overflow: hidden; position: relative; }
+  .fill { height: 100%; width: 0%; border-radius: 999px;
+    background: linear-gradient(90deg, var(--ind), var(--cyan));
+    transition: width .6s cubic-bezier(.22,.61,.36,1); position: relative; }
+  .fill::after { content:""; position:absolute; inset:0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent);
+    transform: translateX(-100%); animation: shimmer 1.8s infinite; }
+  @keyframes shimmer { 100% { transform: translateX(100%); } }
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 22px 0 18px; }
+  .stat { background: #0c1424; border: 1px solid var(--line); border-radius: 14px; padding: 12px 10px; text-align: center; }
+  .stat .v { font-size: 19px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .stat .l { font-size: 10.5px; color: var(--mut); text-transform: uppercase; letter-spacing: .6px; margin-top: 3px; }
+  .grid { display: grid; grid-template-columns: repeat(40, 1fr); gap: 3px; margin-top: 6px; }
+  .cell { aspect-ratio: 1; border-radius: 2px; background: #16203a; transition: background .3s; }
+  .cell.on { background: linear-gradient(135deg, var(--ind), var(--cyan)); }
+  .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 18px;
+    font-size: 11.5px; color: var(--mut); }
+  .ok { color: var(--grn); } .err { color: #f87171; }
+  .done .dot { background: var(--grn); animation: none; }
+  .done .pct { background: linear-gradient(90deg, var(--grn), var(--cyan)); -webkit-background-clip: text; background-clip: text; }
+  .badge { padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); background:#0c1424; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" id="card">
+      <div class="head">
+        <span class="dot" id="dot"></span>
+        <div>
+          <div class="title" id="ttl">Subiendo imágenes a Cloudflare R2…</div>
+          <div class="sub">bucket <b id="bucket">garantias-repuestos</b> · actualiza cada 1 s</div>
+        </div>
+      </div>
+
+      <div class="pctrow">
+        <div class="pct" id="pct">0%</div>
+        <div class="count"><b id="up">0</b> / <span id="total">13508</span> imágenes</div>
+      </div>
+
+      <div class="bar"><div class="fill" id="fill"></div></div>
+
+      <div class="stats">
+        <div class="stat"><div class="v" id="web">0</div><div class="l">Web</div></div>
+        <div class="stat"><div class="v" id="thumb">0</div><div class="l">Miniaturas</div></div>
+        <div class="stat"><div class="v" id="rate">—</div><div class="l">img / s</div></div>
+        <div class="stat"><div class="v" id="eta">—</div><div class="l">Faltan</div></div>
+        <div class="stat"><div class="v" id="mb">0</div><div class="l">MB ≈</div></div>
+      </div>
+
+      <div class="grid" id="gridEl"></div>
+
+      <div class="foot">
+        <span class="badge" id="status">conectando…</span>
+        <span id="upd"></span>
+      </div>
+    </div>
+  </div>
+
+<script>
+  const TOTAL_MB = 254;
+  const gridEl = document.getElementById("gridEl");
+  const CELLS = 120;
+  for (let i = 0; i < CELLS; i++) { const d = document.createElement("div"); d.className = "cell"; gridEl.appendChild(d); }
+  const cells = [...gridEl.children];
+
+  function fmtEta(s) {
+    if (s == null || !isFinite(s)) return "—";
+    s = Math.round(s);
+    const m = Math.floor(s / 60), ss = s % 60;
+    return m > 0 ? m + "m " + String(ss).padStart(2, "0") + "s" : ss + "s";
+  }
+
+  async function tick() {
+    try {
+      const r = await fetch("/data", { cache: "no-store" });
+      const d = await r.json();
+      const total = d.total || 13508;
+      const up = d.uploaded || 0;
+      const pct = Math.min(100, (up / total) * 100);
+
+      document.getElementById("pct").textContent = pct.toFixed(1) + "%";
+      document.getElementById("up").textContent = up.toLocaleString();
+      document.getElementById("total").textContent = total.toLocaleString();
+      document.getElementById("web").textContent = (d.web || 0).toLocaleString();
+      document.getElementById("thumb").textContent = (d.thumb || 0).toLocaleString();
+      document.getElementById("rate").textContent = d.rate ? d.rate.toFixed(1) : "—";
+      document.getElementById("eta").textContent = d.done ? "0s" : fmtEta(d.etaSec);
+      document.getElementById("mb").textContent = (pct / 100 * TOTAL_MB).toFixed(0) + " / " + TOTAL_MB;
+      document.getElementById("fill").style.width = pct + "%";
+      document.getElementById("bucket").textContent = d.bucket || "garantias-repuestos";
+
+      const on = Math.round(pct / 100 * CELLS);
+      for (let i = 0; i < CELLS; i++) cells[i].classList.toggle("on", i < on);
+
+      const upd = new Date(d.lastUpdate || Date.now());
+      document.getElementById("upd").textContent = "última lectura " + upd.toLocaleTimeString("es-PE");
+      document.getElementById("status").textContent = d.error ? "⚠ " + d.error : (d.done ? "✅ subida completa" : "subiendo…");
+
+      if (d.done) {
+        document.getElementById("card").classList.add("done");
+        document.getElementById("ttl").textContent = "¡Subida completada! 🎉";
+        document.getElementById("dot").style.background = "#34d399";
+      }
+    } catch (e) {
+      document.getElementById("status").textContent = "esperando al servidor…";
+    }
+  }
+  tick();
+  setInterval(tick, 1000);
+</script>
+</body>
+</html>

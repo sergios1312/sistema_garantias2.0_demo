@@ -1,0 +1,474 @@
+10010S Motor
+15516S18R Motor
+15516S18R Motor Sticker
+20 L Spray Tank(YC.SJ.WS003584.04)
+4850 Import Port(YC.DZ.SS000386)
+4850 Power Module（YC.DZ.UU000467）
+6-pin Cable Rubber Cover
+6-pin Cable Sealing Ring
+AC Cable (EU)(YC.XC.D00146.01)
+AC Cable (US&CA)(YC.XC.D00148.01)
+AC Power Plug(YC.DZ.SS000441)
+AG415_脚架_底部玻纤板（加长）_02(YC.JG.XW000004.02)
+Adaptive Board Communication Cable (RH)(YC.XC.XX000335.03)
+Adaptive Board-Main Board_FPC(YC.DZ.PF000036)
+Aerial-Electronics Bracket (Right) (Die Cast)(YC.WJ.ZZ003541.02)
+Aerial-Electronics System (FCC)
+Agras T20 Aerial-Electronics System (FCC)
+Air Inlet Cover Board Dustproof Foam(YC.JG.MQ000113.02)
+Air-Cooled Heat Sink
+Aircraft Arm
+Aircraft Arm Lever
+Aircraft Arm Shaft Gasket (Lower)
+Aircraft Arm Shaft Gasket (Upper)
+Aircraft Arm Tube Clamp
+Aircraft Arm_ESC Copper Connector Sealing Rubber Piece_01(YC.XJ.QT000306.02)
+Aircraft Frame Cable Pad
+Aircraft Frame Insert
+Aircraft_Aircraft Arm Anti-Scratch Rubber_01(YC.XJ.QT000332)
+Aircraft_Arm Anti-scratch Rubber B_01(YC.XJ.QT000333.01)
+Aircraft_Avionics Fixing Bracket (Left)_V3(YC.WJ.ZZ002578)
+Airframe Carbon Fixing Piece(YC.SJ.WS003139.01)
+Airframe Fixing Bolt (Short)(YC.WJ.ZZ002790.03)
+Airframe Fixing Carbon Board
+Airframe L-shaped Aluminum Tube (Left)(BC.AG.SS000253.01)
+Airframe_Airframe Fixing Bolt M3X24_01(YC.WJ.ZZ002626)
+Airframe_Airframe Fixing Bolt M3X47_01(YC.WJ.ZZ002619)
+Airframe_Long Fixing Bolt_01(YC.WJ.ZZ002788.03)
+Aluminum Rivet(YC.WJ.L01071)
+Avionics_USB Lateral Cover_V2(YC.SJ.WS002624)
+Barometer Baffle Plate
+Base Locking Piece(YC.WJ.ZZ001235.02)
+Base Mounting Piece(YC.SJ.WS001248.03)
+Base Station Tripod
+Battery Bracket Module
+Battery Charging Cable (Outside of Mainland China)
+Battery Cover
+Battery Front Side Cover Plate
+Battery Lower Rubber Pad(YC.XJ.QT000187)
+Battery Plug Sealing Ring
+Battery Release Button Decorative Piece(YC.SJ.MQ000127.02)
+Battery Release Button(YC.SJ.WS003419.05)
+Battery Station Positive Polar Cable (150 mm)
+Battery Station U-Type Frame
+Battery Thermal Insulation Foam
+Battery Upper Cover Foam
+Battery Vibration Absorbing Foam
+Bluetooth Antenna
+Bottom Shell Baffle
+Bracket Rubber Sleeve
+Buffer Bottom Pad
+Button (Shutter Logo)
+CAN Port Rubber Stopper(YC.WJ.ZZ001049.04)
+Cable Clamp 01
+Cable Clamp 02
+Cable Plastic Tube
+Cable Protective Rubber
+Centrifugal Sprinkler Disk
+Charger AC Power Input Cable Positive & Negative Cable(YC.XC.DD000237)
+Charger AC Power Input Ground Lead(YC.XC.XX000384)
+Charger AC Power Output Cable (With Blue Negative)(YC.XC.XX000365)
+Charger AC Power Output Cable (With Red Positive)(YC.XC.DD000238.04)
+Charger Button Cap(YC.SJ.WS002466)
+Charger Fan Metal Cover(YC.WJ.ZZ002484)
+Charger Fixing Metal Plate(YC.WJ.ZZ002501)
+Charger Main Board Fixing Nut(YC.WJ.ZZ002500.02)
+Charger Management Main Board PCBA (including firmware)(Damage assess the small components and replace the large module)(BC.AG.SS000118)
+Charger Power Button Ground Lead(YC.XC.XX000375)
+Charger Power Button(YC.DZ.SS000392)
+Charger Rear Decorative Plate
+Charger Shielding Foam(YC.PM.QT000114)
+Charger Side Board C(YC.SJ.WS002328)
+Charger Side Plate A(YC.SJ.WS002327)
+Charger Silicone Rubber Cover Button Cap(YC.XJ.QT000256.02)
+Charger U-shaped Metal Frame(YC.WJ.ZZ002485)
+Charger USB Update Adapter Board(Damage assess the small components and replace the large module)(BC.AG.SS000122)
+Charger Upper Cover Module
+Charger Upper Cover(YC.SJ.WS002326)
+Charger_Auxiliary Power Board Dustproof Blister Hood(YC.SJ.WS002781)
+Charger_Auxiliary Power Board Insulation Piece Upper Cover(YC.SJ.WS002745.02)
+Charger_Nameplate(YC.WJ.ZZ002540)
+Circlip(YC.JG.BJ000383.03)
+Conductive Cloth (24 × 8 × 0.1 mm)
+Conductive Foam
+Conductive Foam (11 × 3.2 × 1.2 mm)
+Conductive Foam (22 × 3.2 × 1.2 mm)
+Conductive Foam (5.5 × 3.2 × 1.2 mm)
+Control Stick End(YC.WJ.ZZ002098.01)
+D12000i- Charging Coil (ZS)
+D12000i-O形橡胶密封圈（RATO）
+D12000i-定位销-A型（RATO）
+D12000iEP - Piston (RATO)
+D12500iE-Oxygen Sensor (RATO)(upgrade）
+D12500iE-六角台阶螺栓（RATO）
+D12500iE-卡箍（RATO）
+D12500iE-双头螺柱（bm=1.5d）（RATO）
+D12500iE-线夹（L=100&D=10.6&b=Φ6）（RATO）
+D14000iE -Front Wheel (RATO) (upgrade）
+D14000iE- Air Cleaner Bracket (RATO)(upgrade）
+D14000iE- Air Filter Front Shell(ZS)(upgrade）
+D14000iE- Air Filter Rear Shell(ZS)(upgrade）
+D14000iE- Carburetor Pad(ZS)(upgrade）
+D14000iE- Crankcase Body (ZS)(upgrade）
+D14000iE- Crankcase Cover (ZS)(upgrade）
+D14000iE- Crankcase Gasket (ZS)(upgrade）
+D14000iE- Cylinder Head Gasket (ZS)(upgrade）
+D14000iE- Engine Front Fixing Plate (ZS)(upgrade）
+D14000iE- Engine Rear Fixing Plate (ZS)(upgrade）
+D14000iE- Exhaust Muffler Anti-scalding Baffle(ZS)(upgrade）
+D14000iE- Exhaust Pipe (ZS)(upgrade）
+D14000iE- Foam Filter Element (ZS)(upgrade）
+D14000iE- Frame Damping Base (RATO)(upgrade）
+D14000iE- Frame Damping Base Bracket (RATO)(upgrade）
+D14000iE- Handle (ZS)(upgrade）
+D14000iE- Temperature Sensor (ZS)(upgrade）
+D14000iE-Air Guide Backboard Assembly（ZS）(upgrade）
+D14000iE-Controller AirBaffle Assy（ZS）(upgrade）
+D14000iE-Controller Mounting Lower Bracket Assembly（ZS）(upgrade）
+D14000iE-Controller Mounting Upper Bracket Assembly（ZS）(upgrade）
+D14000iE-Cylinder Head Mounting Pin (ZS)(upgrade）
+D14000iE-Electric Injector Nozzle (RATO)
+D14000iE-Electronic Fuel Injection Damping Motor (ZS)
+D14000iE-Engine（ZS）(upgrade）
+D14000iE-Intake Pipe Assembly（ZS）(upgrade）
+D14000iE-Motor Blower Housing（ZS)(upgrade）
+D14000iE-Muffler Outer Cover(ZS)(upgrade）
+D14000iE-Oil Drain Hose Hook Flat Washer (ZS)(upgrade）
+D14000iE-Operation Panel Cable (ZS)(upgrade）
+D14000iE-Rotor Removing Tooling（RATO）
+D14000iE-Starter Fan Hood（ZS）(upgrade）
+D14000iE-Starter Outer Shell (ZS)(upgrade）
+D14000iE-Support Base(ZS)(upgrade）
+D14000iE-抱箍（ZS）（φ45）（升级版）
+D14000iE-抱箍（φ50）（ZS）（升级版）
+D14000iE-气缸头上导风板（ZS）(升级版)
+D14000iE-空滤器固定支耳（ZS）(升级版)
+D14000iE-进气软管固定支耳（ZS）（升级版）
+D14000iE-进气软管（ZS）(升级版)
+D4500i- Engine
+D6000i - Air Cleaner Paper Filter Front Shell (RATO)
+D6000i - Fuel Tank Cover (RATO)(CA)
+D8000iE-抱箍(φ15）（ZS）
+DB2160 Intelligent Flight Battery Upper Cover Module(Excluding the Interface Board))
+DJI RC Mini Phone Holder
+DJI RC Plus 2
+DJI Smart Controller Screen Protector(YC.BZ.JJ000553.01)
+Damping Block (Front and Back Arm)(YC.SJ.WS003429.01)
+Debug Port Inner Silicone Rubber
+Delivery Pump Bracket
+Delivery Pump Cover
+Delivery Pump Eccentric Bracket
+Delivery Pump Module
+Delivery Pump Motor Rubber
+Delivery Pump Outlet Tube
+Delivery Pump Signal Cable
+Dial Film(YC.SJ.WS001427.01)
+Distribution Board Module
+Dustproof Plug
+ESC Bracket
+ESC Bus Cable Clip
+ESC Bus Cover Sealing Ring
+ESC Bus Sealing Ring
+ESC Bus Waterproof Cover Plate
+Ethernet Silicone Rubber
+Ethernet Type-C Port Rubber Cover
+FPV Supporting Piece
+Fan
+Fan (12038)
+Focus/Shutter Button Board(BC.RM.PP000083.04)
+Front Aircraft Arm Power Cable
+Front Airframe _Upper Cover Filter (Rear)_01(YC.SJ.MQ000076)
+Front Airframe_Upper Cover Filter (Front)_01(YC.SJ.MQ000075)
+Front FPV Bracket
+Front FPV Cover
+Front Frame Aluminum Piece
+Front Frame Cable Protective Rubber (Large)
+Front Frame Cable Protective Rubber (Small)
+Front Frame Lower Carbon Board
+Front Frame Upper Carbon Board
+Front Shell Cable Bracket
+Front Shell Lower Cover
+Front Shell Sealing Bracket (Left)
+Front Shell Sealing Bracket (Right)
+Front Shell Side Cover
+Front Shell Small Cover
+Front Shell Upper Cover
+Golden box seal R=25MM(YC.BZ.J00137)
+Guided Light Beam
+Hose Adapter
+Hose Wear-Resistant Foam(YC.PM.QT000162.02)
+IMU Fixing Piece
+Intelligent Battery Station Indicator Notification Sticker
+Intelligent Charger Three-Phased Input Cable
+L-type Tube
+Landing Gear Carbon Tube
+Landing Gear Carbon-Added Aluminum Alloy Adapter
+Landing Gear Fixing Base (Front Left and Rear Right)
+Landing Gear Fixing Base (Front Right and Rear Left)
+Landing Gear Fixing Piece （M1&M2）
+Landing Gear Fixing Piece（M1&M2）
+Landing Gear Vertical Rod(BC.AG.SS000256.01)
+Left Aircraft Arm Connector
+Left Handle
+Liquid Level Gauge Sealing Ring
+Locking Piece Handle Module
+Locking Piece_Aircraft Arm Connecting Rod Shaft
+Locking Piece_Connecting Rod
+Locking Piece_Handle Rubber Sleeve
+Lower Shell Module(BC.AG.SS000236.01)
+LuXshare AC cable (KR)(YC.XC.D00150.01)
+LuXshare AC cable (TW)(YC.XC.D00152.01)
+M1 & M4 Aircraft Arm (Middle Front & Middle Rear) (General)
+M1 & M4 Aircraft Arm ESC Composite Cable
+M1 Aircraft Arm (Front Right) (General)
+M16-PP035035-35-14(YC.WJ.L01209.01)
+M2 & M6 Aircraft Arm ESC Composite Cable
+M25-HC00980040-055020-5103-N
+M3 x 8 Black Screw(YC.WJ.LL000219)
+M30-HC00800030-055030-5103-Y
+M30-HC01050045-055030-5103-Y
+M30-PBW00700030-055020-3123-Y(YC.WJ.LL000226)
+M4 Aircraft Arm (Rear Right) (General)
+M4*30 Black Screw with Pad(YC.WJ.LL000218)
+M4*8 Black Screw with Pad(YC.WJ.LL000216)
+M40-HC00950065-140035-0003-N
+M40-HC03000140-072040-5104-N
+M40-HC140140-55-85(YC.WJ.L00874.02)
+M40-HP03160080-135031-0003-Y
+M40-HT00920060-150020-0023-Y(YC.ST.LL000038.02)
+M60-NCW02400200-120060-5100-N
+Main Board-SDR_FPC(BC.HY.PP000025)
+Main Controller Lower Shell Module (Incl. Built-in Antenna)
+Main Controller RTK Module
+Mavic 2 Enterprise Protector Case(YC.BZ.BB000044.01)
+Middle Frame Carbon Tube (Left)
+Middle Frame Carbon Tube (Right)
+Middle Frame Connector
+Mist Sprinkler Adapter Board
+Mist Sprinkler Cable
+Mist Sprinkler Disk
+Mist Sprinkler Hose (Long)
+Mist Sprinkler Hose (Short)
+Mist Sprinkler Motor
+Motor Hole Cover
+Mount Crossbeam Shaft
+NUT M40-SN090030-5103
+Network Card Port Board-Power Board_FPC(BC.HY.PP000029)
+Omnidirectional Digital Radar
+Omnidirectional Digital Radar(Damage assess the small components and replace the large module)(BC.AG.SS000215)
+One-Way Valve Core Sealing Ring(YC.JG.MY000026.02)
+One-Way Valve Core Spring(YC.WJ.TT000157.04)
+One-way Valve Limit Block(YC.SJ.WS003560.01)
+One-way Valve module
+Pin (34 mm)
+Pin (57.5 mm)
+Plug Rubber
+Plunger Pump Module (With Signal Cable)
+Positioning Pin
+Power Adapter AC Cable (EU)
+Power Adapter AC Cable (KR)
+Power Adapter AC Cable (US)
+Power Board-Main Board_FPC(BC.HY.PP000028)
+Power Button Board(BC.BX.P00355.01)
+Power Cable Clamp (Left)
+Power Cable Clamp (Right)
+Power Distribution Board_Left Black ESC Power Cable(YC.XC.DD000265.04)
+Power Distribution Board_Left Red ESC Power Cable
+Power Distribution Board_PCB Cushion Gum_01(YC.XJ.QT000325.02)
+Power Distribution Board_Right Red ESC Power Cable(YC.XC.DD000268.04)
+Power Distribution Module
+Power Module (Excluding Charging Cable) (EMC)
+Propeller Anti-Wear Sleeve
+Propeller Spacer
+Propulsion ESC 6-Pin Connector Sealing Ring(YC.JG.MY000032.01)
+Protector Case Inner Container
+Pump One-way Valve
+Pump_Pump Cover Set Screw(YC.WJ.ZZ002699)
+Pump_eccenter Bracket(YC.WJ.ZZ002594)
+RTK & SDK Feeder Fixing Piece
+RTK Antenna Fixing Base
+RTK Base Station II_Foot-bridge & Extension Rod Module（BC.AG.SS000056.01）
+RTK Feeder (Black)
+RTK Feeder (White)
+RTK Feeder Fixing Piece
+RTK_Silicone Sealing Ring(YC.XJ.QT000281.01)
+Radar Cable Sealing Ring
+Radar Cable Waterproof Cover
+Radar Fixing Base Bottom Base
+Radar Fixing Bracket (Front)(YC.JG.ZS000151.02)
+Radar Supporting Carbon Tube (Long)
+Radar Supporting Carbon Tube (Short)
+Rear Aircraft Arm Power Cable
+Rear Airframe Fixing Carbon Plate
+Rear Airframe_Back Adhesive Teflon Pad_01(YC.SJ.MQ000094.01)
+Rear Airframe_Ziptie Base B_01(YC.SJ.WS002966)
+Rear FPV Bracket
+Rear FPV Signal Cable
+Rear Frame Aluminum Parts
+Rear Frame Hole Plug Rubber
+Rear Frame Lower Carbon Board
+Rear Frame Upper Carbon Board
+Rear Frame_Carbon Board Anti-scratch Rubber (YC.XJ.QT000409.01)
+Rear LED Module
+Rear Radar Cable Clip
+Rear Shell Lower Cover
+Rear Shell Lower Cover B
+Rear Shell Lower Cover B Sealing Ring
+Rear Shell Lower Cover Sealing Ring
+Rear Shell Screw Plug
+Rear Shell Upper Cover
+Record Button Gasket(YC.XJ.QT000177.01)
+Remote Controlle_Bottom Cover_01(YC.SJ.WS000830)
+Remote Controller Battery Cover Switch Shielding Piece
+Remote Controller Expansion Module Bottom Cover
+Remote Controller Left Hook(YC.WJ.ZZ003653)
+Remote Controller SDR Antenna(YC.DZ.A00309)
+Remote Controller_Battery Board Cable_01 (RH)(YC.XC.XX000157.02)
+Remote Controller_Battery Board Cable_01(YC.XC.XX000157)
+Remote Controller_Battery Port Board(FXZY)(BC.TP.SS000037)
+Remote Controller_Bottom Cover Back Adhesive_Left_01(YC.SJ.WS000943)
+Remote Controller_Bottom Cover Back Adhesive_Right_01(YC.SJ.WS000944)
+Remote Controller_Bottom Cover Soft Rubber_Left_01（YC.SJ.WS000989）
+Remote Controller_Built-in Battery Slider Spring_01(YC.WJ.TT000053.01)
+Remote Controller_C Button Silicone Rubber_01(YC.SJ.JG000106)
+Remote Controller_C1 Button Cable_01(YC.XC.XX000156)
+Remote Controller_Display Module(BC.TP.SS000050.02)
+Remote Controller_Lower Shell Left Button Board(BC.HY.PP000031)
+Remote Controller_Main Board（FFC ）
+Remote Controller_Network Card Cover_01(YC.SJ.WS000846)
+Remote Controller_Network Card USB Port Board(BC.TP.SS000042)
+Remote Controller_OTG Cable (RH)(YC.XC.XX000185.03)
+Remote Controller_Power Board(BC.TP.SS000038)
+Remote Controller_RTH Button Module(BC.TP.SS000052)
+Remote Controller_Upper Shell Module(BC.TP.SS000049)
+Remote Controller_Wi-Fi Board(BC.TP.SS000043)
+Right Handle
+Rope Release Part
+Round Ridged Base Bracket
+Round Ridged Bottom Base
+Round Ridged Bottom Base Sealing Ring
+Round Ridged Female Base
+Round Ridged Female Base Filter
+Round Ridged Female Base Fixing Rubber
+Rubber Damper
+SDR Port Plug
+Screw (M16-PF00300021-032009-3123-Y)
+Screw (M30-HCW01000080-055030-5104-N)
+Screw (T16-PP00400040-030005-0323-N)
+Screw (T25-HC00600050-040010-3123-N)
+Screw Alignment Bracket
+Screw M20-HC00600040-038020-5104-Y
+Screw M20-HC050050-38-85(YC.WJ.L01527)
+Screw M20-HP040040-40-21(YC.WJ.L00545)
+Screw M25-HC00600060-047025-3123-Y
+Screw M25-HC00800079-047025-4123-Y
+Screw M30-HC00800080-055030-4103-Y
+Screw T20-TC045045-40-85(YC.WJ.L01381)
+Screwdriver Handle(YC.SJ.WS002993.02)
+Sealing Bracket Sealing Ring (Left)
+Sealing Bracket Sealing Ring (Right)
+Sealing Ring (OD=31.35 mm)
+Sealing Ring (OD=47.4 mm)
+Sealing Ring (OD=63.6 mm)
+Sleeve Bracket
+Sleeve Bracket Adapter
+Solenoid Valve
+Solenoid Valve Module Filter
+Spray Lance
+Spray Lance Hose Sleeve
+Spray Lance Rubber
+Spray Tank
+Spray Tank (50L)
+Spray Tank (80L)
+Spray Tank Foot Pads
+Spray Tank Legs
+Spray Tank One-way Valve Rotating Nut(YC.SJ.WS002442.04)
+Spray Tank Rubber Pad (Front Left/Rear Right)
+Spray Tank_NFC Reader Upper Cover(YC.SJ.WS002440)
+Spray Tank（8L）
+Spraying Board_24  Connector Sealing Ring_V3(YC.XJ.QT000212.05)
+Spread Tank Block
+Spring Shielding Piece(YC.SJ.WS003420.03)
+Sprinkler Extended Fixing Rod (Left)(YC.JG.ZS000377.02)
+Sprinkler Hose (Long)
+Sprinkler Hose (Short)
+Survey Pole
+Survey Pole Fixing Bracket
+Survey Pole Fixing Nut
+Survey Pole Release
+T-shaped Crossbeam
+T10 Battery Station Board Module
+T10 Power Module Communication Cable
+T16 Radar
+T16-PC00400040-030008-0323-N
+T16-TC00450045-032007-3123-N(YC.ST.LL000130.02)
+T20 Rear Airframe Rubber Ring & Gasket Kit
+T20 Remote Controller Accessory Kit (GKAS)(BC.AG.SS000283)
+T20PP0600603021(YC.WJ.L00536.02)
+T30 Battery Charging Cable
+T30 Power Module Communication Cable
+T40-HC00800080-072040-5103-N
+T40-HC01500150-072040-5103-N
+T60电池采样线12PIN
+T60电池采样线16PIN
+Thermal Pad (36.5×151 mm)
+Thermal Pad (7×41.81 mm)
+Thumb Nu
+Tri-Vision Sensor Cover Plate
+Tri-Vision Signal Cable A
+Tri-Vision Signal Cable B
+Triple-Fisheye Vision Sensor Module
+USB Type-C Cable (RH)(YC.XC.XX000167.02)
+Upper Shell
+Upper Thermal Insulation Foam
+Upper and Lower Shell Sealing Ring
+Valve Core
+WA-PL5.1*11*0.8-5103-01(YC.WJ.LP000030)
+Water Pump_Valve Seat Sealing Ring(YC.XJ.QT000231.02)
+Wi-Fi Board-Main Board_FPC(YC.DZ.PF000118)
+Winch System Payload Control Board
+Y-tee Part
+Y-tee Part Rubber Stopper
+φ3.0x8 Self-tapping Screw(YC.WJ.L00382)
+【Mavic 2/Mavic Air/T20】Control Stick Soft Rubber Ring(YC.SJ.JG000102.01)
+【P4 RTK】Flat Cable Base Sticker(YC.BZ.J00931.01)
+【P4 RTK】MF833V Network Card (Outside of Mainland China)(YC.DZ.SS000133)
+【T10】Load Sensor (No.1 and No.2)
+【T10】Load Sensor (No.3 and No.4)
+【T20】 Remote Controller_Upper Shell Module（with screen）（BC.AG.SS000268.01 ）
+【T20】RC Stick Mounting Piece (Left)(YC.SJ.D00199.01)
+【T30】10018 Motor(BC.AG.SS000381)
+【T30】Aerial-Electronics Module Thermal Pad(YC.JG.MQ000707)
+【T30】Antenna Foam(YC.JG.MQ000073)
+【T30】Button Round Gasket(YC.XJ.QT000110)
+【T30】Cable Sleeve(YC.JG.JS000008)
+【T30】Coaxial Cable Fixing Piece(YC.JG.BJ000197)
+【T30】Confirm Button Rubber Pad(YC.JG.MQ000841)
+【T30】Cross-headed Self-tapping Screw (Thin) φ1.6X34(YC.WJ.L00158)
+【T30】DJI Smart Controller Button Protecting EVA(YC.BZ.XX000597)
+【T30】Fan Bracket Back Glue(YC.JD.JD000072)
+【T30】Fan Bracket Foam(YC.JG.MQ000247)
+【T30】Front Shell Upper Cover(YC.JG.ZS001057)
+【T30】GPS Foam(YC.PM.DD000042)
+【T30】Heat Sink Conductive Foam(YC.PM.DD000038)
+【T30】IMU Screw M1.6*3.5(YC.WJ.L00018)
+【T30】M1.6×4-φ3×1 Cross Recessed Countersunk Flat Head?Screw(YC.WJ.L00420)
+【T30】M20-PP050050-30-21 V2(YC.WJ.L00655)
+【T30】Photosensitive Shielding Piece(YC.SJ.WS002747)
+【T30】RTK Antenna Module(BC.AG.SS000370)
+【T30】RTK Dongle USB Port Mounting Piece(YC.JG.BJ000373)
+【T30】Remote Controller Air Vent Sealing Foam(YC.JG.MQ000245)
+【T30】Remote Controller Image Transmission Board(BC.AG.SS000397)
+【T30】Remote Controller Main Board(BC.AG.SS000394)
+【T30】Remote Controller_Battery Power Button Spring_01(YC.WJ.TT000091)
+【T30】Sealing Foam (Fan)(YC.JG.MQ000246)
+【T30】Shutter Button Spring(YC.WJ.TT000140)
+【T30】Spray System_Ziptie(YC.QT.QT000007)
+【T30】T16-PC030030-30-34(YC.WJ.L01124)
+【T30】Upward Radar Module(BC.AG.SS000376)
+【T30】Vibration Motor(YC.DZ.MD000024)
+【T30】YC.WJ.L00556.01(YC.WJ.L00556)
+【T】 Front Airframe Rubber Piece & Gasket Set(BC.AG.SS000142)
+【T】 Rear Airframe Rubber Piece & Gasket Set(BC.AG.SS000143)
+【T】 Rubber Piece, Ring & Gasket Set(BC.AG.SS000147)
+螺丝 T20-PP00500050-035014-3123-N
