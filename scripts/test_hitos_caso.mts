@@ -172,6 +172,49 @@ const AHORA = T(20);
   }
 }
 
+// ── created_at que NO es una creación real (caso importado) ──
+// La migración de Lark insertó filas en abr-2026 para casos recibidos en 2025:
+// created_at queda MESES después de la recepción. Pintarlo como "creación"
+// dejaría la línea de tiempo en orden imposible.
+{
+  const h = hitosDeCaso(
+    {
+      created_at: "2026-04-16T00:34:35.826Z", // fecha de la migración
+      fecha_ingreso: "2025-09-08",            // recepción real, 7 meses ANTES
+      fecha_inicio: null,
+      fecha_salida: "2025-09-08",
+    },
+    [],
+    AHORA
+  );
+  eq(h.creacion.fecha, null, "created_at posterior a la recepción se descarta");
+  eq(h.ingreso.fecha, "2025-09-08", "la recepción real sí se conserva");
+  eq(h.entrega.fecha, "2025-09-08", "la entrega real sí se conserva");
+}
+
+// ── ...pero NO descartar el mismo día (desfase UTC vs fecha-día) ──
+// created_at es timestamptz UTC y fecha_ingreso se ancla a las 00:00 UTC, así
+// que en un caso creado y recibido el mismo día created_at queda unas horas
+// "después". Sin margen se perdería la creación de los casos normales.
+{
+  const h = hitosDeCaso(
+    { created_at: "2026-01-13T20:25:00.000Z", fecha_ingreso: "2026-01-13", fecha_inicio: null, fecha_salida: null },
+    [{ t: T(14), estado: "EN REPARACION" }],
+    AHORA
+  );
+  eq(h.creacion.fecha, "2026-01-13T20:25:00.000Z", "creado y recibido el mismo día → se conserva");
+}
+
+// ── Sin recepción no hay con qué comparar: se conserva ───────
+{
+  const h = hitosDeCaso(
+    { created_at: D(2), fecha_ingreso: null, fecha_inicio: null, fecha_salida: null },
+    [],
+    AHORA
+  );
+  eq(h.creacion.fecha, D(2), "sin fecha_ingreso no se puede descartar la creación");
+}
+
 // ── Parseo del texto libre del historial ─────────────────────
 {
   const filas = [

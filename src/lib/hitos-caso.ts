@@ -121,6 +121,22 @@ export function hitosDeCaso(
   const tIngreso = ts(caso.fecha_ingreso);
   const tSalida = ts(caso.fecha_salida);
 
+  // ── ¿Es `created_at` una fecha de creación REAL? ────────────
+  // En los casos importados (migración de Lark, abr-2026) created_at es el
+  // instante en que la migración insertó la fila, no cuándo nació el caso: hay
+  // casos recibidos en set-2025 con created_at de abr-2026. Pintar eso como
+  // "Creación del caso" es peor que no pintar nada — parece un dato fiable y
+  // deja la línea de tiempo en orden imposible (creado después de recibido).
+  //
+  // Se descarta solo si la creación va MÁS DE UN DÍA por detrás de la recepción.
+  // El margen no es cosmético: created_at es un timestamptz UTC y fecha_ingreso
+  // una fecha-día que se ancla a las 00:00 UTC, así que en un caso creado y
+  // recibido el mismo día created_at queda "después" por unas horas. Sin el
+  // margen se descartaría la fecha de creación de los casos normales del día.
+  const tCreated = ts(caso.created_at);
+  const creacionEsFiable =
+    tCreated !== null && (tIngreso === null || tCreated - tIngreso <= MS_DIA);
+
   // ── Línea de tiempo ordenada ────────────────────────────────
   // Ancla en la recepción (el caso está INGRESADO desde que se recibe, aunque
   // ese cambio no siempre deje fila en el historial), luego los eventos, y
@@ -179,7 +195,9 @@ export function hitosDeCaso(
     .sort((a, b) => b.dias - a.dias);
 
   return {
-    creacion: { fecha: caso.created_at, precision: "instante" },
+    creacion: creacionEsFiable
+      ? { fecha: caso.created_at, precision: "instante" }
+      : HITO_VACIO,
     ingreso: caso.fecha_ingreso
       ? { fecha: caso.fecha_ingreso, precision: "dia" }
       : HITO_VACIO,

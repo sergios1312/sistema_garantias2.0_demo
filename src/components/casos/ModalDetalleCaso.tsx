@@ -1188,36 +1188,46 @@ export function ModalDetalleCaso({
                     ) : (
                       <>
                         <ol className="relative border-l border-slate-700 ml-1.5 space-y-3">
-                          {[
-                            { icono: FileText,      etiqueta: "Creación del caso",   hito: hitos?.creacion },
-                            { icono: ClipboardCheck, etiqueta: "Recepción",          hito: hitos?.ingreso },
-                            { icono: Wrench,        etiqueta: "Inicio de reparación", hito: hitos?.inicioReparacion },
-                            { icono: CheckCircle2,  etiqueta: "Fin de trabajo",      hito: hitos?.finTrabajo },
-                            { icono: FileOutput,    etiqueta: "Entrega",             hito: hitos?.entrega },
-                          ].map(({ icono: Icono, etiqueta, hito }) => (
-                            <li key={etiqueta} className="ml-4 flex items-start gap-2">
-                              <span
-                                className={`absolute -left-[7px] w-3 h-3 rounded-full border-2 border-slate-900 ${
-                                  hito?.fecha ? "bg-indigo-500" : "bg-slate-700"
-                                }`}
-                              />
-                              <Icono className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${hito?.fecha ? "text-slate-400" : "text-slate-600"}`} />
-                              <div className="min-w-0">
-                                <p className="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">{etiqueta}</p>
-                                <p className={`text-sm mt-0.5 ${hito?.fecha ? "text-slate-200" : "text-slate-600"}`}>
-                                  {formatHito(hito)}
-                                  {hito?.respaldo && (
-                                    <span
-                                      className="ml-2 text-[10px] text-amber-400/80"
-                                      title="Sin registro en el historial: se muestra la fecha de inicio del caso, que se ingresa aparte y puede no coincidir."
-                                    >
-                                      (estimado)
-                                    </span>
-                                  )}
-                                </p>
-                              </div>
-                            </li>
-                          ))}
+                          {(() => {
+                            const filas = [
+                              { icono: FileText,       etiqueta: "Creación del caso",    hito: hitos?.creacion },
+                              { icono: ClipboardCheck, etiqueta: "Recepción",            hito: hitos?.ingreso },
+                              { icono: Wrench,         etiqueta: "Inicio de reparación", hito: hitos?.inicioReparacion },
+                              { icono: CheckCircle2,   etiqueta: "Fin de trabajo",       hito: hitos?.finTrabajo },
+                              { icono: FileOutput,     etiqueta: "Entrega",              hito: hitos?.entrega },
+                            ];
+                            // Con historial se pintan TODOS los hitos: ahí un hueco
+                            // es información real ("aún no ha ocurrido"). Sin
+                            // historial (casos importados / migrados de Lark) solo
+                            // se pintan los que tienen dato: un "Fin de trabajo —"
+                            // no significaría que falta, sino que nunca se registró,
+                            // y esa fila vacía solo confunde.
+                            return (hitos?.reconstruible ? filas : filas.filter((f) => f.hito?.fecha))
+                              .map(({ icono: Icono, etiqueta, hito }) => (
+                                <li key={etiqueta} className="relative pl-4 flex items-start gap-2">
+                                  <span
+                                    className={`absolute -left-[7px] top-1 w-3 h-3 rounded-full border-2 border-slate-900 ${
+                                      hito?.fecha ? "bg-indigo-500" : "bg-slate-700"
+                                    }`}
+                                  />
+                                  <Icono className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${hito?.fecha ? "text-slate-400" : "text-slate-600"}`} />
+                                  <div className="min-w-0">
+                                    <p className="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">{etiqueta}</p>
+                                    <p className={`text-sm mt-0.5 ${hito?.fecha ? "text-slate-200" : "text-slate-600"}`}>
+                                      {formatHito(hito)}
+                                      {hito?.respaldo && (
+                                        <span
+                                          className="ml-2 text-[10px] text-amber-400/80"
+                                          title="Sin registro en el historial: se muestra la fecha de inicio del caso, que se ingresa aparte y puede no coincidir."
+                                        >
+                                          (estimado)
+                                        </span>
+                                      )}
+                                    </p>
+                                  </div>
+                                </li>
+                              ));
+                          })()}
                         </ol>
 
                         {/* Un caso sin transiciones en el historial (importado en
